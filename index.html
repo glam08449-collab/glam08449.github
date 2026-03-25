@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神諭之門：每日運勢占卜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- 首頁區塊 -->
+        <div id="home-section" class="section active">
+            <h1 class="title">🔮 神諭之門</h1>
+            <p class="subtitle">傾聽星辰的耳語，揭示今日的命運軌跡...</p>
+            <div class="crystal-ball">
+                <canvas id="magic-canvas" width="200" height="200"></canvas>
+            </div>
+            <button id="draw-btn" class="magic-btn">開始占卜</button>
+        </div>
+
+        <!-- 載入中區塊 -->
+        <div id="loading-section" class="section">
+            <div class="loader">🌌 星辰運轉中...</div>
+        </div>
+
+        <!-- 結果區塊 -->
+        <div id="result-section" class="section">
+            <div class="result-card">
+                <h2 id="result-type" class="result-type">大吉</h2>
+                <p id="result-desc" class="result-desc">簡短描述</p>
+
+                <div class="aspects-grid">
+                    <div class="aspect-item">
+                        <span class="aspect-icon">💼</span>
+                        <h3 class="aspect-title">工作</h3>
+                        <p id="aspect-work" class="aspect-text">工作分析</p>
+                    </div>
+                    <div class="aspect-item">
+                        <span class="aspect-icon">📚</span>
+                        <h3 class="aspect-title">學業</h3>
+                        <p id="aspect-study" class="aspect-text">學業分析</p>
+                    </div>
+                    <div class="aspect-item">
+                        <span class="aspect-icon">❤️</span>
+                        <h3 class="aspect-title">愛情</h3>
+                        <p id="aspect-love" class="aspect-text">愛情分析</p>
+                    </div>
+                    <div class="aspect-item">
+                        <span class="aspect-icon">💰</span>
+                        <h3 class="aspect-title">金錢</h3>
+                        <p id="aspect-money" class="aspect-text">金錢分析</p>
+                    </div>
+                </div>
+
+                <div class="closing-remark">
+                    <p id="result-closing">結語</p>
+                </div>
+            </div>
+            <button id="redraw-btn" class="magic-btn outline">再占卜一次</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
